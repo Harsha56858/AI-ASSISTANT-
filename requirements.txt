@@ -1,0 +1,12 @@
+send2trash>=1.8
+SpeechRecognition==3.10.4
+PyAudio==0.2.14
+pyttsx3==2.90
+psutil==6.0.0
+pyautogui==0.9.54
+pillow==10.4.0
+pycaw==20240210
+comtypes==1.4.5
+vosk==0.3.45
+requests==2.32.3
+packaging==24.2
